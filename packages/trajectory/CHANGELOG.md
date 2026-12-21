@@ -1,5 +1,11 @@
 # @assistant-ui/trajectory
 
+## 0.1.3
+
+### Patch Changes
+
+- [#11505](https://github.com/assistant-ui/assistant-ui/pull/11505) [`76aca16`](https://github.com/assistant-ui/assistant-ui/commit/76aca16348b3baf7e1e0869636002754ba0140cb) - feat: `TrajectoryTreeTranscript` from `@assistant-ui/trajectory/react/tree` draws a tree without ever referencing the converter or Shiki, so a bundle that only draws trees leaves both out ([@Yonom](https://github.com/Yonom))
+
 ## 0.1.2
 
 ### Patch Changes

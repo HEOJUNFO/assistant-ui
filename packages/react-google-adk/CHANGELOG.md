@@ -1,5 +1,13 @@
 # @assistant-ui/react-google-adk
 
+## 0.0.46
+
+### Patch Changes
+
+- [#11485](https://github.com/assistant-ui/assistant-ui/pull/11485) [`2cc9b5f`](https://github.com/assistant-ui/assistant-ui/commit/2cc9b5faffd48baae8a8ebbd0f6021ca10aebdfb) - Keep streamed replies separate when an ADK turn ends without repeating its text. ([@lhy-dcf](https://github.com/lhy-dcf))
+- Updated dependencies [[`fd31040`](https://github.com/assistant-ui/assistant-ui/commit/fd31040d7ffe7940ee329713ed87068a8a8047ea), [`ce5662e`](https://github.com/assistant-ui/assistant-ui/commit/ce5662e45be531874a5127661f52219e10ccf1e5), [`051af34`](https://github.com/assistant-ui/assistant-ui/commit/051af3400680fbbdf0aa84365359320d0f903ac3)]:
+  - @assistant-ui/core@0.3.44
+
 ## 0.0.45
 
 ### Patch Changes

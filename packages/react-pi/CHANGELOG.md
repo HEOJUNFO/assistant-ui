@@ -1,5 +1,13 @@
 # @assistant-ui/react-pi
 
+## 0.0.39
+
+### Patch Changes
+
+- [#11513](https://github.com/assistant-ui/assistant-ui/pull/11513) [`f450a48`](https://github.com/assistant-ui/assistant-ui/commit/f450a48b1b862276e6088acdd3ae79302e65f280) - Emit `session_shutdown` before disposing an evicted Pi thread and wait for shutdown to finish before reopening, deleting, reading, or disposing the supervisor. ([@okisdev](https://github.com/okisdev))
+- Updated dependencies [[`fd31040`](https://github.com/assistant-ui/assistant-ui/commit/fd31040d7ffe7940ee329713ed87068a8a8047ea), [`ce5662e`](https://github.com/assistant-ui/assistant-ui/commit/ce5662e45be531874a5127661f52219e10ccf1e5), [`051af34`](https://github.com/assistant-ui/assistant-ui/commit/051af3400680fbbdf0aa84365359320d0f903ac3)]:
+  - @assistant-ui/core@0.3.44
+
 ## 0.0.38
 
 ### Patch Changes

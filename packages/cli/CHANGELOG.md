@@ -1,5 +1,11 @@
 # assistant-ui
 
+## 0.0.143
+
+### Patch Changes
+
+- [#11514](https://github.com/assistant-ui/assistant-ui/pull/11514) [`ac15104`](https://github.com/assistant-ui/assistant-ui/commit/ac15104a7bdaff55bb9aed84c1f75440aaccb4e5) - Sync `tool-fallback.aui.tsx` template mirror with shared `getToolCallOutcome` helper. ([@okisdev](https://github.com/okisdev))
+
 ## 0.0.142
 
 ### Patch Changes

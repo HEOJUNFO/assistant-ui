@@ -1,5 +1,15 @@
 # @assistant-ui/react
 
+## 0.15.45
+
+### Patch Changes
+
+- [#11508](https://github.com/assistant-ui/assistant-ui/pull/11508) [`5d04ab7`](https://github.com/assistant-ui/assistant-ui/commit/5d04ab7e1220e3a882b236d80656e4cc8d5242b4) - Account for the top-anchor reserve when reporting viewport bottom state. ([@rupic-app](https://github.com/apps/rupic-app))
+
+- [#11503](https://github.com/assistant-ui/assistant-ui/pull/11503) [`ae9678b`](https://github.com/assistant-ui/assistant-ui/commit/ae9678b4e8b5d3363c3d0c196eed2ec761d3bf8b) - Keep the smooth text reveal from stopping between the two code units of a surrogate pair, which rendered a lone surrogate (shown as U+FFFD) for a frame before the rest of the character arrived. ([@egg119](https://github.com/egg119))
+- Updated dependencies [[`fd31040`](https://github.com/assistant-ui/assistant-ui/commit/fd31040d7ffe7940ee329713ed87068a8a8047ea), [`ce5662e`](https://github.com/assistant-ui/assistant-ui/commit/ce5662e45be531874a5127661f52219e10ccf1e5), [`051af34`](https://github.com/assistant-ui/assistant-ui/commit/051af3400680fbbdf0aa84365359320d0f903ac3)]:
+  - @assistant-ui/core@0.3.44
+
 ## 0.15.44
 
 ### Patch Changes
